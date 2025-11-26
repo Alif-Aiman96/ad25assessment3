@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702332847325",
+    "project_id": "iot-app-e1425",
+    "storage_bucket": "iot-app-e1425.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702332847325:android:191ecacbc75b7122944734",
+        "android_client_info": {
+          "package_name": "com.example.ad254a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjfkko1GdsZNXcy18qM04Ve8JwGuRJD98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
